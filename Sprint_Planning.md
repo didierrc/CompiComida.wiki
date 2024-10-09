@@ -1,22 +1,21 @@
-# Sprint Planning
 Here you will find a detailed breakdown of what each team member have done (or will have to do) along the creation of this Project.
 
 ---
 
-## 🛒 Sprint 1: Basic Grocery List Management 🥘
+# 🛒 Sprint 1: Basic Grocery List Management 🥘
 **Duration:** 3 weeks  
 **Total Hours:** 20h group work + 10h individual work
 
-### Goals:
+## Goals:
 - Develop a basic user interface for managing grocery lists.
 - Implement functionality to add, remove, and categorize grocery items.
 
-### Key Concepts:
+## Key Concepts:
 - **Activity and Fragments**: UI creation using activities and fragments.
 - **RecyclerView**: Display a list of grocery items.
 - **Data Persistence**: Store grocery lists with SharedPreferences or SQLite.
 
-### Tasks and Responsibilities:
+## Tasks and Responsibilities:
 - **Member A: UI Design**
   - Design the main interface (XML layout).
   - Create mockups for user experience.
@@ -31,20 +30,20 @@ Here you will find a detailed breakdown of what each team member have done (or w
 
 ---
 
-## 🥩 Sprint 2: Meal Planning and Price Comparison 💲
+# 🥩 Sprint 2: Meal Planning and Price Comparison 💲
 **Duration:** 3 weeks  
 **Total Hours:** 20h group work + 10h individual work
 
-### Goals:
+## Goals:
 - Introduce meal planning functionality.
 - Implement a basic price comparison feature.
 
-### Key Concepts:
+## Key Concepts:
 - **Networking**: Fetch data from external APIs for price comparison.
 - **Fragments**: Separate screens for meal planning using fragments.
 - **ViewModel**: Manage UI-related data with ViewModel.
 
-### Tasks and Responsibilities:
+## Tasks and Responsibilities:
 - **Member A: Meal Planning UI**
   - Design the meal planning interface.
   - Create a layout for displaying meal options.
@@ -59,20 +58,20 @@ Here you will find a detailed breakdown of what each team member have done (or w
 
 ---
 
-## ⚠️ Sprint 3: Expiry Notifications and Voice Input 📢
+# ⚠️ Sprint 3: Expiry Notifications and Voice Input 📢
 **Duration:** 3 weeks  
 **Total Hours:** 20h group work + 10h individual work
 
-### Goals:
+## Goals:
 - Implement expiry notifications for pantry items.
 - Add voice input functionality for adding items.
 
-### Key Concepts:
+## Key Concepts:
 - **AlarmManager**: Set notifications for expiry dates.
 - **Speech Recognition**: Implement voice input for adding items.
 - **BroadcastReceiver**: Handle notifications with BroadcastReceiver.
 
-### Tasks and Responsibilities:
+## Tasks and Responsibilities:
 - **Member A: Notification System**
   - Implement the notification system using AlarmManager.
   - Set up logic for tracking expiry dates.
@@ -86,7 +85,7 @@ Here you will find a detailed breakdown of what each team member have done (or w
   - Optimize performance based on user feedback.
 
 ---
-## 🚀 Future Features (if time allows):
+# 🚀 Future Features (if time allows):
 - **Shopping History**: View past purchases and trends.
 - **Recipe Suggestions**: Suggest recipes based on pantry items.
 - **List Sharing**: Share grocery lists with others.
