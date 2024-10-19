@@ -3,8 +3,6 @@ Here you will find a detailed breakdown of what each team member have done (or w
 ---
 
 # 🛒 Sprint 1: Basic Grocery List Management 🥘
-**Duration:** 3 weeks  
-**Total Hours:** 20h group work + 10h individual work
 
 ## Goals:
 - Develop a basic user interface for managing grocery lists.
@@ -30,16 +28,13 @@ Here you will find a detailed breakdown of what each team member have done (or w
 
 ---
 
-# 🥩 Sprint 2: Meal Planning and Price Comparison 💲
-**Duration:** 3 weeks  
-**Total Hours:** 20h group work + 10h individual work
+# 🥩 Sprint 2: Meal Planning and ... (TBD)
 
 ## Goals:
 - Introduce meal planning functionality.
-- Implement a basic price comparison feature.
 
 ## Key Concepts:
-- **Networking**: Fetch data from external APIs for price comparison.
+- **Networking**: Usage of Firebase to gather Meals from Cloud.
 - **Fragments**: Separate screens for meal planning using fragments.
 - **ViewModel**: Manage UI-related data with ViewModel.
 
@@ -48,9 +43,7 @@ Here you will find a detailed breakdown of what each team member have done (or w
   - Design the meal planning interface.
   - Create a layout for displaying meal options.
   
-- **Member B: API Integration**
-  - Research and implement APIs for price comparison.
-  - Handle JSON parsing for external data.
+- **Member B: TBD
   
 - **Member C: ViewModel Implementation**
   - Implement ViewModel to manage data related to meal plans.
@@ -58,17 +51,13 @@ Here you will find a detailed breakdown of what each team member have done (or w
 
 ---
 
-# ⚠️ Sprint 3: Expiry Notifications and Voice Input 📢
-**Duration:** 3 weeks  
-**Total Hours:** 20h group work + 10h individual work
+# ⚠️ Sprint 3: Expiry Notifications and ... TBD
 
 ## Goals:
 - Implement expiry notifications for pantry items.
-- Add voice input functionality for adding items.
 
 ## Key Concepts:
 - **AlarmManager**: Set notifications for expiry dates.
-- **Speech Recognition**: Implement voice input for adding items.
 - **BroadcastReceiver**: Handle notifications with BroadcastReceiver.
 
 ## Tasks and Responsibilities:
@@ -76,23 +65,31 @@ Here you will find a detailed breakdown of what each team member have done (or w
   - Implement the notification system using AlarmManager.
   - Set up logic for tracking expiry dates.
   
-- **Member B: Voice Input Implementation**
-  - Integrate speech recognition for adding items.
-  - Create a user interface for voice input.
+- **Member B: TBD
   
 - **Member C: Testing and Optimization**
   - Test the app for bugs and usability.
   - Optimize performance based on user feedback.
 
 ---
-# 🚀 Future Features (if time allows):
-- **Shopping History**: View past purchases and trends.
-- **Recipe Suggestions**: Suggest recipes based on pantry items.
-- **List Sharing**: Share grocery lists with others.
-- **Dietary Preferences**: Filter items by dietary needs (e.g., vegan, gluten-free).
-- **Inventory Management**: Track pantry inventory and suggest restocks.
-- **Barcode Scanning**: Add items by scanning barcodes.
-- **Gamification**: Challenges or rewards for completing lists or meal planning.
-- **Automatic photos**: Ability to add photos automatically for regular items like bread, water, milk, ...
-- **Price tracking charts**: Apart from setting a price for an item. It would be beneficial to see charts on the fluctuation of price along time.
+# 🚀 Future Features (from Sprint 2):
+- Meal planning: Choosing a meal, adding automatically a new grocery list with ingredients. Show ingredients and all
+sort of info about meal (time, number of people, ...). See: [RecetasWeb](www.recetasgratis.net)
+- Expiry Notifications: Notify when a product is going to expire.
+- Barcode Scanning: Add or Search items by scanning barcodes. Connection to other pages such as Amazon.
+- Map of Supermarkets near you.
+- Filter products by category.
+- Inventory Management: Track pantry inventory and suggest restocks.
+
+## Other features if time and complexity allows:
+- Price comparison: Let user check how prices of its different products have been fluctuating along time.
+- Shopping History: View past purchases and trends.
+- Recipe Suggestions: Suggest recipes based on pantry items.
+- List Sharing: Share grocery lists with others.
+- Dietary Preferences: Filter items by dietary needs (e.g., vegan, gluten-free).
+- Gamification: Challenges or rewards for completing lists or meal planning.
+- Automatic photos: Ability to add photos automatically for regular items like bread, water, milk, ...
+- Price tracking charts: Apart from setting a price for an item. It would be beneficial to see charts on the fluctuation of price along time.
+- Add products through Voice Recognition.
+
 
